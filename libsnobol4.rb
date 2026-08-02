@@ -2,7 +2,7 @@ class Libsnobol4 < Formula
   desc "High-performance SNOBOL4-style pattern matching library"
   homepage "https://github.com/JPetsis/libsnobol4"
   url "https://github.com/JPetsis/libsnobol4/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "0d55e30a91d9b600f772717a7274751152ae7ad329b8a94dab9da01b9a4718b4"
+  sha256 "a024d3050163b6fcecde32ba3633e9004554540a9ed459fd79f412dd747140d0"
   license "Apache-2.0"
   head "https://github.com/JPetsis/libsnobol4.git", branch: "main"
 
