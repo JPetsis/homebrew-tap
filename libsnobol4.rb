@@ -30,7 +30,7 @@ class Libsnobol4 < Formula
         return 0;
       }
     C
-    system ENV.cc, "test.c", "-o", "test",
+    system ENV.cc, "test.c", "-o", "test", "-std=c23",
            "-I#{include}", "-L#{lib}", "-lsnobol4"
     assert_match "1.0.0", shell_output("./test")
     system "pkg-config", "--exists", "libsnobol4"
