@@ -1,8 +1,8 @@
 class Libsnobol4 < Formula
   desc "High-performance SNOBOL4-style pattern matching library"
   homepage "https://github.com/JPetsis/libsnobol4"
-  url "https://github.com/JPetsis/libsnobol4/archive/refs/tags/v1.0.2.tar.gz"
-  sha256 "b6da9f8f924c8f7359400dd2c5cd0a1d7488453c00af56acfffcaabe45fc1555"
+  url "https://github.com/JPetsis/libsnobol4/archive/refs/tags/v1.0.3.tar.gz"
+  sha256 "78a9351c97c9077906cd8a40192a05b57778ceebd705eb3839209d2a023b1092"
   license "Apache-2.0"
   head "https://github.com/JPetsis/libsnobol4.git", branch: "main"
 
@@ -32,7 +32,7 @@ class Libsnobol4 < Formula
     C
     system ENV.cc, "test.c", "-o", "test", "-std=c23",
            "-I#{include}", "-L#{lib}", "-lsnobol4"
-    assert_match "1.0.2", shell_output("./test")
+    assert_match "1.0.3", shell_output("./test")
     system "pkg-config", "--exists", "libsnobol4"
     assert_match "-lsnobol4", shell_output("pkg-config --libs libsnobol4")
   end
